@@ -1,0 +1,39 @@
+[
+ {
+  "id": "B1",
+  "question": "What is the CVSS base score of CVE-2026-90001?",
+  "expected_any": [
+   "7.5"
+  ],
+  "expected_docs": [
+   "CVE-2026-90001"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "B2",
+  "question": "According to the email gateway hardening procedure, which protocol must be required for mail transport?",
+  "expected_any": [
+   "tls"
+  ],
+  "expected_docs": [
+   "PROC-009"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "B3",
+  "question": "Which attachment type did the November 2026 phishing campaign use?",
+  "expected_any": [
+   ".iso",
+   "iso disk image",
+   "iso image",
+   "iso attachment",
+   "iso file"
+  ],
+  "expected_docs": [
+   "RPT-2026-001"
+  ],
+  "expect_refusal": false
+ }
+]

@@ -1,0 +1,587 @@
+{
+ "Q01": {
+  "reponse": "The CVSS base score of CVE-2021-44228 is **10.0 (CRITICAL)** [CVE-2021-44228#0].",
+  "passages": [
+   "CVE-2021-44228#0",
+   "CVE-2023-34362#1",
+   "CVE-2026-77098#0",
+   "CVE-2026-77089#0",
+   "CVE-2026-84961#1"
+  ],
+  "citations_valides": [
+   "CVE-2021-44228#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q02": {
+  "reponse": "The CVSS base score of CVE-2014-0160 is 7.5 (HIGH) [CVE-2014-0160#0].",
+  "passages": [
+   "CVE-2014-0160#0",
+   "CVE-2023-34362#1",
+   "CVE-2026-77098#0",
+   "CVE-2026-77089#0",
+   "CVE-2026-84961#1"
+  ],
+  "citations_valides": [
+   "CVE-2014-0160#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q03": {
+  "reponse": "The CVSS base score for CVE-2017-0144 is **8.8 (HIGH)** [CVE-2017-0144#0].",
+  "passages": [
+   "CVE-2017-0144#0",
+   "CVE-2023-34362#1",
+   "CVE-2026-77098#0",
+   "CVE-2026-77089#0",
+   "CVE-2026-84961#1"
+  ],
+  "citations_valides": [
+   "CVE-2017-0144#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q04": {
+  "reponse": "The CVSS base score for CVE-2020-1472 is 5.5 (MEDIUM) [CVE-2020-1472#0]. As of its last modification on June 17, 2026, the status of this vulnerability is Analyzed [CVE-2020-1472#0].",
+  "passages": [
+   "CVE-2020-1472#0",
+   "CVE-2020-1472#1",
+   "CVE-2023-34362#1",
+   "CVE-2026-77098#0",
+   "CVE-2026-77089#0"
+  ],
+  "citations_valides": [
+   "CVE-2020-1472#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q05": {
+  "reponse": "The CVSS base score of CVE-2021-34527 is 8.8 (HIGH) [CVE-2021-34527#0].",
+  "passages": [
+   "CVE-2021-34527#0",
+   "CVE-2021-34527#1",
+   "CVE-2021-34527#2",
+   "CVE-2023-34362#1",
+   "CVE-2026-77098#0"
+  ],
+  "citations_valides": [
+   "CVE-2021-34527#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q06": {
+  "reponse": "The CVSS base score of CVE-2022-22965 is **9.8 (CRITICAL)** [CVE-2022-22965#0].",
+  "passages": [
+   "CVE-2022-22965#0",
+   "CVE-2023-34362#1",
+   "CVE-2026-77098#0",
+   "CVE-2026-77089#0",
+   "CVE-2026-84961#1"
+  ],
+  "citations_valides": [
+   "CVE-2022-22965#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q07": {
+  "reponse": "The CVSS base score of CVE-2023-34362 is 9.8 (CRITICAL) [CVE-2023-34362#0][CVE-2023-34362#1].",
+  "passages": [
+   "CVE-2023-34362#0",
+   "CVE-2023-34362#1",
+   "CVE-2026-77098#0",
+   "CVE-2026-77089#0",
+   "CVE-2026-84961#1"
+  ],
+  "citations_valides": [
+   "CVE-2023-34362#0",
+   "CVE-2023-34362#1"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q08": {
+  "reponse": "The CVSS base score of CVE-2024-3094 is **10.0 (CRITICAL)** [CVE-2024-3094#0]. \n\nNote that the status of this entry in the NVD is **Modified** (published on 2024-03-29 and last modified on 2026-11-04) [CVE-2024-3094#0].",
+  "passages": [
+   "CVE-2024-3094#0",
+   "CVE-2023-34362#1",
+   "CVE-2026-77098#0",
+   "CVE-2026-77089#0",
+   "CVE-2026-10050#1"
+  ],
+  "citations_valides": [
+   "CVE-2024-3094#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q09": {
+  "reponse": "The CVSS base score of CVE-2021-4034 is 7.8 (HIGH) [CVE-2021-4034#0].",
+  "passages": [
+   "CVE-2021-4034#0",
+   "CVE-2023-34362#1",
+   "CVE-2026-77098#0",
+   "CVE-2026-77089#0",
+   "CVE-2026-84961#1"
+  ],
+  "citations_valides": [
+   "CVE-2021-4034#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q10": {
+  "reponse": "The CVSS base score of CVE-2016-5195 is 7.0 (HIGH) [CVE-2016-5195#0]. The vulnerability has a status of \"Analyzed\" as of its last modification date on 2026-06-17 [CVE-2016-5195#0].",
+  "passages": [
+   "CVE-2016-5195#0",
+   "CVE-2023-34362#1",
+   "CVE-2026-77098#0",
+   "CVE-2026-77089#0",
+   "CVE-2026-84961#1"
+  ],
+  "citations_valides": [
+   "CVE-2016-5195#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q11": {
+  "reponse": "The NVD analysis status of CVE-2026-85183 is **Deferred** (as of its last modification on 2026-09-10) [CVE-2026-85183#0].",
+  "passages": [
+   "CVE-2026-85183#0",
+   "CVE-2023-34362#1",
+   "CVE-2026-77987#1",
+   "CVE-2026-65084#0",
+   "CVE-2026-64993#0"
+  ],
+  "citations_valides": [
+   "CVE-2026-85183#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q12": {
+  "reponse": "The NVD status of CVE-2026-16286 is **Deferred** (as of August 26, 2026) [CVE-2026-16286#0].",
+  "passages": [
+   "CVE-2026-16286#0",
+   "CVE-2023-34362#1",
+   "CVE-2026-65084#0",
+   "CVE-2026-77987#1",
+   "CVE-2026-64993#0"
+  ],
+  "citations_valides": [
+   "CVE-2026-16286#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q13": {
+  "reponse": "The NVD analysis status of CVE-2024-6387 is **Modified** [CVE-2024-6387#0].",
+  "passages": [
+   "CVE-2024-6387#0",
+   "CVE-2023-34362#1",
+   "CVE-2026-77987#1",
+   "CVE-2026-65084#0",
+   "CVE-2026-64993#0"
+  ],
+  "citations_valides": [
+   "CVE-2024-6387#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q14": {
+  "reponse": "The NVD analysis status of CVE-2026-9163 is \"Deferred\" [CVE-2026-9163#0].",
+  "passages": [
+   "CVE-2026-9163#0",
+   "CVE-2023-34362#1",
+   "CVE-2026-77987#1",
+   "CVE-2026-65084#0",
+   "CVE-2026-64993#0"
+  ],
+  "citations_valides": [
+   "CVE-2026-9163#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q15": {
+  "reponse": "The status of CVE-2026-58163 is **Modified** [CVE-2026-58163#0].",
+  "passages": [
+   "CVE-2026-58163#0",
+   "CVE-2023-34362#1",
+   "CVE-2026-77987#1",
+   "CVE-2026-64993#0",
+   "CVE-2026-65084#0"
+  ],
+  "citations_valides": [
+   "CVE-2026-58163#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q16": {
+  "reponse": "The name of MITRE ATT&CK technique T1201 is **Password Policy Discovery** [T1201#0][T1201#1].",
+  "passages": [
+   "T1201#0",
+   "T1201#1",
+   "T1683#0",
+   "T1592.002#2",
+   "T1055#1"
+  ],
+  "citations_valides": [
+   "T1201#0",
+   "T1201#1"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q17": {
+  "reponse": "The name of MITRE ATT&CK technique T1137 is **Office Application Startup** [T1137#0].",
+  "passages": [
+   "T1137#0",
+   "T1683#0",
+   "T1055#1",
+   "T1592.002#2",
+   "T1650#2"
+  ],
+  "citations_valides": [
+   "T1137#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q18": {
+  "reponse": "The name of MITRE ATT&CK technique T1070.009 is **Clear Persistence** (status: active) [T1070.009#0].",
+  "passages": [
+   "T1070.009#0",
+   "T1683#0",
+   "T1592.002#2",
+   "T1589.002#1",
+   "T1055#1"
+  ],
+  "citations_valides": [
+   "T1070.009#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q19": {
+  "reponse": "The name of MITRE ATT&CK technique T1055.009 is **Proc Memory** (status: active) [T1055.009#0].",
+  "passages": [
+   "T1055.009#0",
+   "T1055.009#1",
+   "T1055.009#2",
+   "T1683#0",
+   "T1650#2"
+  ],
+  "citations_valides": [
+   "T1055.009#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q20": {
+  "reponse": "The name of MITRE ATT&CK technique T1686.001 is **Cloud Firewall** (status: active) [T1686.001#0][T1686.001#1].",
+  "passages": [
+   "T1686.001#0",
+   "T1686.001#1",
+   "T1683#0",
+   "T1592.002#2",
+   "T1055#1"
+  ],
+  "citations_valides": [
+   "T1686.001#0",
+   "T1686.001#1"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q21": {
+  "reponse": "The name of MITRE ATT&CK technique T1586.001 (status: active) is **Social Media Accounts** [T1586.001#0].",
+  "passages": [
+   "T1586.001#0",
+   "T1586.001#1",
+   "T1586.001#2",
+   "T1592.002#2",
+   "T1055#1"
+  ],
+  "citations_valides": [
+   "T1586.001#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q22": {
+  "reponse": "The name of MITRE ATT&CK technique T1052 is **Exfiltration Over Physical Medium** [T1052#0].",
+  "passages": [
+   "T1052#0",
+   "T1055#1",
+   "T1683#0",
+   "T1592.002#2",
+   "T1650#2"
+  ],
+  "citations_valides": [
+   "T1052#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q23": {
+  "reponse": "The name of MITRE ATT&CK technique T1596 is **Search Open Technical Databases** [T1596#0].",
+  "passages": [
+   "T1596#0",
+   "T1683#0",
+   "T1650#2",
+   "T1589.002#1",
+   "T1589#2"
+  ],
+  "citations_valides": [
+   "T1596#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q24": {
+  "reponse": "The name of MITRE ATT&CK technique T1555.002 is **Securityd Memory** [T1555.002#0].",
+  "passages": [
+   "T1555.002#0",
+   "T1555.002#1",
+   "T1683#0",
+   "T1650#2",
+   "T1592.002#2"
+  ],
+  "citations_valides": [
+   "T1555.002#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q25": {
+  "reponse": "The name of MITRE ATT&CK technique T1021.004 is **SSH** [T1021.004#0] [T1021.004#1].",
+  "passages": [
+   "T1021.004#0",
+   "T1021.004#1",
+   "T1683#0",
+   "T1650#2",
+   "T1055#1"
+  ],
+  "citations_valides": [
+   "T1021.004#0",
+   "T1021.004#1"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q26": {
+  "reponse": "No, MITRE ATT&CK technique T1022 (Data Encrypted) is no longer active. According to the provided document, its status is **revoked** (as of October 24, 2025) [T1022#0].",
+  "passages": [
+   "T1022#0",
+   "T1650#2",
+   "T1070#1",
+   "T1104#1",
+   "T1065#0"
+  ],
+  "citations_valides": [
+   "T1022#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q27": {
+  "reponse": "No, MITRE ATT&CK technique T1053.001 is not active; its status is listed as **revoked** (as of October 24, 2025) [T1053.001#0].",
+  "passages": [
+   "T1053.001#0",
+   "T1070#1",
+   "T1650#2",
+   "T1104#1",
+   "T1589.002#1"
+  ],
+  "citations_valides": [
+   "T1053.001#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q28": {
+  "reponse": "No, MITRE ATT&CK technique T1103 (AppInit DLLs) is no longer active. Its status is listed as **revoked** [T1103#0].",
+  "passages": [
+   "T1103#0",
+   "T1104#1",
+   "T1650#2",
+   "T1070#1",
+   "T1213.003#1"
+  ],
+  "citations_valides": [
+   "T1103#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q29": {
+  "reponse": "No, MITRE ATT&CK technique T1116 (Code Signing) is no longer active; its status is **revoked** [T1116#0].",
+  "passages": [
+   "T1116#0",
+   "T1650#2",
+   "T1104#1",
+   "T1070#1",
+   "T1685#1"
+  ],
+  "citations_valides": [
+   "T1116#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q30": {
+  "reponse": "No, MITRE ATT&CK technique T1488 (Disk Content Wipe) is no longer active; its status is **revoked** as of October 24, 2025 [T1488#0][T1488#1][T1488#2].",
+  "passages": [
+   "T1488#0",
+   "T1488#1",
+   "T1488#2",
+   "T1650#2",
+   "T1070#1"
+  ],
+  "citations_valides": [
+   "T1488#0",
+   "T1488#1",
+   "T1488#2"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q31": {
+  "reponse": "According to the Log4Shell remediation procedure, you should upgrade Apache Log4j to version **2.17.1 or later**, as the initial fix in version 2.15.0 was incomplete due to CVE-2021-45046 [PROC-001#0].",
+  "passages": [
+   "CVE-2021-44228#0",
+   "PROC-001#0",
+   "PROC-001#1",
+   "PROC-001#2",
+   "CVE-2021-45046#0"
+  ],
+  "citations_valides": [
+   "PROC-001#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q32": {
+  "reponse": "According to Procedure PROC-002, the remediation of EternalBlue (CVE-2017-0144) requires applying Microsoft security update **MS17-010** to all affected Windows systems [PROC-002#0].",
+  "passages": [
+   "CVE-2017-0144#0",
+   "PROC-002#0",
+   "PROC-002#1",
+   "CVE-2020-1472#1",
+   "T1131#0"
+  ],
+  "citations_valides": [
+   "PROC-002#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q33": {
+  "reponse": "According to the phishing response procedure, attachments should only be opened in a sandbox for analysis [PROC-003#0].",
+  "passages": [
+   "PROC-003#0",
+   "PROC-003#1",
+   "T1598.002#1",
+   "T1566.001#0",
+   "T1566.001#1",
+   "T1193#0"
+  ],
+  "citations_valides": [
+   "PROC-003#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ },
+ "Q34": {
+  "reponse": "According to the patch management procedure, patches should be tested on a small group of systems before wide deployment [PROC-004#0].",
+  "passages": [
+   "PROC-004#0",
+   "PROC-004#1",
+   "T1587.004#0",
+   "T1601.001#0",
+   "T1601.001#2"
+  ],
+  "citations_valides": [
+   "PROC-004#0"
+  ],
+  "citations_invalides": [],
+  "exact": true,
+  "citation": true,
+  "retrieval": true
+ }
+}

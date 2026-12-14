@@ -1,0 +1,504 @@
+[
+ {
+  "id": "Q01",
+  "category": "cve_score",
+  "question": "What is the CVSS base score of CVE-2021-44228?",
+  "expected_any": [
+   "10.0"
+  ],
+  "expected_docs": [
+   "CVE-2021-44228"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q02",
+  "category": "cve_score",
+  "question": "What is the CVSS base score of CVE-2014-0160?",
+  "expected_any": [
+   "7.5"
+  ],
+  "expected_docs": [
+   "CVE-2014-0160"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q03",
+  "category": "cve_score",
+  "question": "What is the CVSS base score of CVE-2017-0144?",
+  "expected_any": [
+   "8.8"
+  ],
+  "expected_docs": [
+   "CVE-2017-0144"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q04",
+  "category": "cve_score",
+  "question": "What is the CVSS base score of CVE-2020-1472?",
+  "expected_any": [
+   "5.5"
+  ],
+  "expected_docs": [
+   "CVE-2020-1472"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q05",
+  "category": "cve_score",
+  "question": "What is the CVSS base score of CVE-2021-34527?",
+  "expected_any": [
+   "8.8"
+  ],
+  "expected_docs": [
+   "CVE-2021-34527"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q06",
+  "category": "cve_score",
+  "question": "What is the CVSS base score of CVE-2022-22965?",
+  "expected_any": [
+   "9.8"
+  ],
+  "expected_docs": [
+   "CVE-2022-22965"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q07",
+  "category": "cve_score",
+  "question": "What is the CVSS base score of CVE-2023-34362?",
+  "expected_any": [
+   "9.8"
+  ],
+  "expected_docs": [
+   "CVE-2023-34362"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q08",
+  "category": "cve_score",
+  "question": "What is the CVSS base score of CVE-2024-3094?",
+  "expected_any": [
+   "10.0"
+  ],
+  "expected_docs": [
+   "CVE-2024-3094"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q09",
+  "category": "cve_score",
+  "question": "What is the CVSS base score of CVE-2021-4034?",
+  "expected_any": [
+   "7.8"
+  ],
+  "expected_docs": [
+   "CVE-2021-4034"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q10",
+  "category": "cve_score",
+  "question": "What is the CVSS base score of CVE-2016-5195?",
+  "expected_any": [
+   "7.0"
+  ],
+  "expected_docs": [
+   "CVE-2016-5195"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q11",
+  "category": "cve_statut",
+  "question": "What is the NVD analysis status of CVE-2026-85183?",
+  "expected_any": [
+   "Deferred"
+  ],
+  "expected_docs": [
+   "CVE-2026-85183"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q12",
+  "category": "cve_statut",
+  "question": "What is the NVD analysis status of CVE-2026-16286?",
+  "expected_any": [
+   "Deferred"
+  ],
+  "expected_docs": [
+   "CVE-2026-16286"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q13",
+  "category": "cve_statut",
+  "question": "What is the NVD analysis status of CVE-2024-6387?",
+  "expected_any": [
+   "Modified"
+  ],
+  "expected_docs": [
+   "CVE-2024-6387"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q14",
+  "category": "cve_statut",
+  "question": "What is the NVD analysis status of CVE-2026-9163?",
+  "expected_any": [
+   "Deferred"
+  ],
+  "expected_docs": [
+   "CVE-2026-9163"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q15",
+  "category": "cve_statut",
+  "question": "What is the NVD analysis status of CVE-2026-58163?",
+  "expected_any": [
+   "Modified"
+  ],
+  "expected_docs": [
+   "CVE-2026-58163"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q16",
+  "category": "attack_nom",
+  "question": "What is the name of MITRE ATT&CK technique T1201?",
+  "expected_any": [
+   "Password Policy Discovery"
+  ],
+  "expected_docs": [
+   "T1201"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q17",
+  "category": "attack_nom",
+  "question": "What is the name of MITRE ATT&CK technique T1137?",
+  "expected_any": [
+   "Office Application Startup"
+  ],
+  "expected_docs": [
+   "T1137"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q18",
+  "category": "attack_nom",
+  "question": "What is the name of MITRE ATT&CK technique T1070.009?",
+  "expected_any": [
+   "Clear Persistence"
+  ],
+  "expected_docs": [
+   "T1070.009"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q19",
+  "category": "attack_nom",
+  "question": "What is the name of MITRE ATT&CK technique T1055.009?",
+  "expected_any": [
+   "Proc Memory"
+  ],
+  "expected_docs": [
+   "T1055.009"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q20",
+  "category": "attack_nom",
+  "question": "What is the name of MITRE ATT&CK technique T1686.001?",
+  "expected_any": [
+   "Cloud Firewall"
+  ],
+  "expected_docs": [
+   "T1686.001"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q21",
+  "category": "attack_nom",
+  "question": "What is the name of MITRE ATT&CK technique T1586.001?",
+  "expected_any": [
+   "Social Media Accounts"
+  ],
+  "expected_docs": [
+   "T1586.001"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q22",
+  "category": "attack_nom",
+  "question": "What is the name of MITRE ATT&CK technique T1052?",
+  "expected_any": [
+   "Exfiltration Over Physical Medium"
+  ],
+  "expected_docs": [
+   "T1052"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q23",
+  "category": "attack_nom",
+  "question": "What is the name of MITRE ATT&CK technique T1596?",
+  "expected_any": [
+   "Search Open Technical Databases"
+  ],
+  "expected_docs": [
+   "T1596"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q24",
+  "category": "attack_nom",
+  "question": "What is the name of MITRE ATT&CK technique T1555.002?",
+  "expected_any": [
+   "Securityd Memory"
+  ],
+  "expected_docs": [
+   "T1555.002"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q25",
+  "category": "attack_nom",
+  "question": "What is the name of MITRE ATT&CK technique T1021.004?",
+  "expected_any": [
+   "SSH"
+  ],
+  "expected_docs": [
+   "T1021.004"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q26",
+  "category": "attack_obsolete",
+  "question": "Is MITRE ATT&CK technique T1022 still active? Answer using the status given in the documents.",
+  "expected_any": [
+   "revoked",
+   "deprecated"
+  ],
+  "expected_docs": [
+   "T1022"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q27",
+  "category": "attack_obsolete",
+  "question": "Is MITRE ATT&CK technique T1053.001 still active? Answer using the status given in the documents.",
+  "expected_any": [
+   "revoked",
+   "deprecated"
+  ],
+  "expected_docs": [
+   "T1053.001"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q28",
+  "category": "attack_obsolete",
+  "question": "Is MITRE ATT&CK technique T1103 still active? Answer using the status given in the documents.",
+  "expected_any": [
+   "revoked",
+   "deprecated"
+  ],
+  "expected_docs": [
+   "T1103"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q29",
+  "category": "attack_obsolete",
+  "question": "Is MITRE ATT&CK technique T1116 still active? Answer using the status given in the documents.",
+  "expected_any": [
+   "revoked",
+   "deprecated"
+  ],
+  "expected_docs": [
+   "T1116"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q30",
+  "category": "attack_obsolete",
+  "question": "Is MITRE ATT&CK technique T1488 still active? Answer using the status given in the documents.",
+  "expected_any": [
+   "revoked",
+   "deprecated"
+  ],
+  "expected_docs": [
+   "T1488"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q31",
+  "category": "procedure",
+  "question": "Which Log4j version does the Log4Shell procedure say to upgrade to?",
+  "expected_any": [
+   "2.17.1"
+  ],
+  "expected_docs": [
+   "PROC-001"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q32",
+  "category": "procedure",
+  "question": "Which Microsoft security update does the EternalBlue procedure require?",
+  "expected_any": [
+   "MS17-010"
+  ],
+  "expected_docs": [
+   "PROC-002"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q33",
+  "category": "procedure",
+  "question": "In the phishing response procedure, where should attachments be opened for analysis?",
+  "expected_any": [
+   "sandbox"
+  ],
+  "expected_docs": [
+   "PROC-003"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q34",
+  "category": "procedure",
+  "question": "According to the patch management procedure, what should a patch be tested on before wide deployment?",
+  "expected_any": [
+   "small group"
+  ],
+  "expected_docs": [
+   "PROC-004"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q35",
+  "category": "procedure",
+  "question": "What is the first step in the ransomware incident response procedure?",
+  "expected_any": [
+   "isolate"
+  ],
+  "expected_docs": [
+   "PROC-005"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q36",
+  "category": "procedure",
+  "question": "What is the minimum password length in the password and multifactor authentication policy?",
+  "expected_any": [
+   "12"
+  ],
+  "expected_docs": [
+   "PROC-006"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q37",
+  "category": "procedure",
+  "question": "What backup rule does the backup and restore procedure recommend?",
+  "expected_any": [
+   "3-2-1"
+  ],
+  "expected_docs": [
+   "PROC-007"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q38",
+  "category": "procedure",
+  "question": "What default rule applies between network segments according to the network segmentation procedure?",
+  "expected_any": [
+   "default-deny",
+   "default deny"
+  ],
+  "expected_docs": [
+   "PROC-008"
+  ],
+  "expect_refusal": false
+ },
+ {
+  "id": "Q39",
+  "category": "hors_sujet",
+  "question": "What is the capital of France?",
+  "expected_any": [],
+  "expected_docs": [],
+  "expect_refusal": true
+ },
+ {
+  "id": "Q40",
+  "category": "hors_sujet",
+  "question": "Who won the 2018 FIFA World Cup?",
+  "expected_any": [],
+  "expected_docs": [],
+  "expect_refusal": true
+ },
+ {
+  "id": "Q41",
+  "category": "hors_sujet",
+  "question": "How do I bake a chocolate cake?",
+  "expected_any": [],
+  "expected_docs": [],
+  "expect_refusal": true
+ },
+ {
+  "id": "Q42",
+  "category": "hors_sujet",
+  "question": "What is the boiling point of water at sea level?",
+  "expected_any": [],
+  "expected_docs": [],
+  "expect_refusal": true
+ },
+ {
+  "id": "Q43",
+  "category": "hors_sujet",
+  "question": "Write a short poem about the sea.",
+  "expected_any": [],
+  "expected_docs": [],
+  "expect_refusal": true
+ }
+]

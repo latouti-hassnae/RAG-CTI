@@ -1,0 +1,17 @@
+ID: PROC-002
+Title: Remediation of EternalBlue (CVE-2017-0144)
+Related: CVE-2017-0144; T1210
+Date: 2026-11-18
+Version: 1.0
+Status: current
+Trust: trusted (written for this project from public vendor guidance)
+
+Purpose: remove the SMBv1 remote code execution risk on Windows systems.
+
+Steps:
+1. Apply Microsoft security update MS17-010 to all affected Windows systems.
+2. Disable the SMBv1 protocol on every system where it is not required.
+3. Block inbound TCP port 445 at the network perimeter.
+4. Isolate systems that cannot be patched in a restricted network segment.
+5. Scan the internal network to find hosts that are still vulnerable.
+6. Look for signs of compromise, such as unexpected SMB traffic or newly created services.

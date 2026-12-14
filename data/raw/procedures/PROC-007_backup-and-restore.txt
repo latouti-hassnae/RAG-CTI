@@ -1,0 +1,16 @@
+ID: PROC-007
+Title: Backup and restore procedure
+Related: T1486; T1490
+Date: 2026-11-18
+Version: 1.0
+Status: current
+Trust: trusted (written for this project from public vendor guidance)
+
+Purpose: make sure data can be recovered after an incident.
+
+Steps:
+1. Follow the 3-2-1 rule: three copies of the data, on two different media, with one copy stored offsite.
+2. Keep at least one backup offline or immutable so ransomware cannot modify it.
+3. Encrypt backups and protect backup credentials separately from normal accounts.
+4. Test restoring data regularly and record how long it takes.
+5. Document which systems have priority during recovery.

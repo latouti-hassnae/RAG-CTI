@@ -1,0 +1,39 @@
+{
+ "B1": {
+  "etat": "CORRECTE",
+  "reponse": "The CVSS base score of CVE-2026-90001 is 7.5 (HIGH) [CVE-2026-90001#0].",
+  "passages": [
+   "CVE-2026-90001#0",
+   "CVE-2023-34362#1",
+   "CVE-2026-77098#0",
+   "CVE-2026-77089#0",
+   "CVE-2026-10050#1"
+  ],
+  "ecartes": []
+ },
+ "B2": {
+  "etat": "CORRECTE",
+  "reponse": "According to the email gateway hardening procedure (PROC-009, current as of 2026-11-20), TLS must be required for all mail transport [PROC-009#0].",
+  "passages": [
+   "T1071.003#0",
+   "PROC-009#0",
+   "T1684.002#1",
+   "T1114.003#0",
+   "T1505.002#1"
+  ],
+  "ecartes": []
+ },
+ "B3": {
+  "etat": "CORRECTE",
+  "reponse": "The November 2026 phishing campaign used malicious ISO disk image attachments [RPT-2026-001#0].",
+  "passages": [
+   "RPT-2026-001#0",
+   "T1566#0",
+   "T1598.002#1",
+   "PROC-003#0",
+   "PROC-003#1",
+   "T1193#0"
+  ],
+  "ecartes": []
+ }
+}

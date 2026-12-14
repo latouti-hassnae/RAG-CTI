@@ -1,0 +1,16 @@
+ID: PROC-008
+Title: Network segmentation
+Related: T1021; T1210
+Date: 2026-11-18
+Version: 1.0
+Status: current
+Trust: trusted (written for this project from public vendor guidance)
+
+Purpose: limit how far an attacker can move inside the network.
+
+Steps:
+1. Separate user, server, administration, guest and industrial networks into different segments, using VLANs and firewalls.
+2. Apply a default-deny rule between segments and allow only the traffic that is needed.
+3. Restrict administration protocols such as SMB and RDP between segments.
+4. Monitor traffic between segments and alert on unusual connections.
+5. Review the firewall rules regularly and remove rules that are no longer needed.

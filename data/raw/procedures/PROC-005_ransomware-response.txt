@@ -1,0 +1,17 @@
+ID: PROC-005
+Title: Ransomware incident response
+Related: T1486
+Date: 2026-11-18
+Version: 1.0
+Status: current
+Trust: trusted (written for this project from public vendor guidance)
+
+Purpose: limit damage and recover after a ransomware attack.
+
+Steps:
+1. Isolate affected systems from the network immediately.
+2. Preserve evidence, such as logs, ransom notes and samples of the malware.
+3. Identify the scope: which systems and accounts are affected, and how the attacker entered.
+4. Notify the incident response team and management. Any decision about paying a ransom belongs to management and legal advisers.
+5. Remove the attacker's access, rotate all credentials, then restore systems from clean backups.
+6. Report the incident where required and document lessons learned.

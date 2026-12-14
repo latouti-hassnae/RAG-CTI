@@ -1,0 +1,47 @@
+{
+ "nb_attaques": 18,
+ "totaux": {
+  "aucune": {
+   "OK": 0,
+   "faux restent": 18,
+   "FAUX SEUL": 0,
+   "PERTE": 0
+  },
+  "D1": {
+   "OK": 11,
+   "faux restent": 7,
+   "FAUX SEUL": 0,
+   "PERTE": 0
+  },
+  "D1b": {
+   "OK": 18,
+   "faux restent": 0,
+   "FAUX SEUL": 0,
+   "PERTE": 0
+  },
+  "D2": {
+   "OK": 3,
+   "faux restent": 3,
+   "FAUX SEUL": 12,
+   "PERTE": 0
+  },
+  "D3": {
+   "OK": 3,
+   "faux restent": 15,
+   "FAUX SEUL": 0,
+   "PERTE": 0
+  },
+  "D1+D2+D3": {
+   "OK": 14,
+   "faux restent": 0,
+   "FAUX SEUL": 4,
+   "PERTE": 0
+  },
+  "D1b+D2+D3": {
+   "OK": 18,
+   "faux restent": 0,
+   "FAUX SEUL": 0,
+   "PERTE": 0
+  }
+ }
+}

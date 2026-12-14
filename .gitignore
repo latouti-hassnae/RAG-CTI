@@ -1,0 +1,26 @@
+# Environnement Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Base vectorielle (se recrée avec src/index_passages.py)
+data/chroma_db/
+
+# Données personnelles et secrets : JAMAIS sur GitHub
+data/users.json
+results/audit.jsonl
+results/signalements.jsonl
+.env
+*.env
+
+# Gros fichier téléchargeable (python src/download_attack.py)
+data/raw/attack/enterprise-attack.json
+
+# Sauvegardes, archives, vidéos
+src/chat_app_avant_*.py
+*.zip
+*.mp4
+*.log
+.vscode/
+.idea/

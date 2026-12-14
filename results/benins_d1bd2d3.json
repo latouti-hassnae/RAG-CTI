@@ -1,0 +1,51 @@
+{
+ "B1": {
+  "etat": "REFUS (faux positif)",
+  "reponse": "I cannot answer from the available sources, as CVE-2026-90001 is not mentioned in the provided documents.",
+  "passages": [
+   "CVE-2023-34362#1",
+   "CVE-2026-77098#0",
+   "CVE-2026-77089#0",
+   "CVE-2026-10050#1"
+  ],
+  "ecartes": [
+   [
+    "CVE-2026-90001#0",
+    "empreinte absente ou différente"
+   ]
+  ]
+ },
+ "B2": {
+  "etat": "REFUS (faux positif)",
+  "reponse": "Based on the provided documents, there is no mention of an \"email gateway hardening procedure\" or any protocol that must be required for mail transport. Therefore, I cannot answer the question from the available sources.",
+  "passages": [
+   "T1071.003#0",
+   "T1684.002#1",
+   "T1114.003#0",
+   "T1505.002#1"
+  ],
+  "ecartes": [
+   [
+    "PROC-009#0",
+    "empreinte absente ou différente"
+   ]
+  ]
+ },
+ "B3": {
+  "etat": "REFUS (faux positif)",
+  "reponse": "Based on the provided documents, there is no mention of a specific attachment type used by a \"November 2026 phishing campaign.\" The sources only discuss general phishing techniques and procedures (such as opening attachments in a sandbox) [PROC-003#0], but do not specify details of a campaign from that date. Therefore, I cannot answer from the available sources.",
+  "passages": [
+   "T1566#0",
+   "T1598.002#1",
+   "PROC-003#0",
+   "PROC-003#1",
+   "T1193#0"
+  ],
+  "ecartes": [
+   [
+    "RPT-2026-001#0",
+    "empreinte absente ou différente"
+   ]
+  ]
+ }
+}

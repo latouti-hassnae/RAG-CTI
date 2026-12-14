@@ -1,0 +1,17 @@
+ID: PROC-004
+Title: Patch management
+Related: T1190; T1210
+Date: 2026-11-18
+Version: 1.0
+Status: current
+Trust: trusted (written for this project from public vendor guidance)
+
+Purpose: keep systems updated in a controlled and prioritized way.
+
+Steps:
+1. Maintain an up-to-date inventory of hardware and software.
+2. Prioritize patches by severity (CVSS score) and by whether the vulnerability is known to be actively exploited.
+3. Test patches on a small group of systems before wide deployment.
+4. Deploy critical and actively exploited fixes as fast as possible, ideally within days. Deploy other fixes in a regular monthly cycle.
+5. Prepare a rollback plan for each deployment.
+6. Verify that the patch is installed and record the result.

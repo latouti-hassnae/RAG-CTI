@@ -1,0 +1,17 @@
+ID: PROC-001
+Title: Remediation of Log4Shell (CVE-2021-44228)
+Related: CVE-2021-44228; CVE-2021-45046; T1190
+Date: 2026-11-18
+Version: 1.0
+Status: current
+Trust: trusted (written for this project from public vendor guidance)
+
+Purpose: remove the Log4Shell remote code execution risk in Apache Log4j 2.
+
+Steps:
+1. Inventory every system and application that uses Apache Log4j 2. Check log4j-core JAR files, including those packaged inside other JARs and containers.
+2. Upgrade Log4j to a fixed release. Version 2.15.0 was the first fix but it was incomplete (CVE-2021-45046), so upgrade to 2.17.1 or later.
+3. If an upgrade is not immediately possible, remove the JndiLookup class from the log4j-core JAR as a temporary mitigation. Setting formatMsgNoLookups alone is not a complete fix.
+4. Block outbound connections from servers to the internet where possible, to prevent callbacks to attacker-controlled servers.
+5. Search application logs for the string ${jndi: to detect exploitation attempts.
+6. Re-scan the environment and document which systems were fixed.
